@@ -1,0 +1,763 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Libre+Franklin:wght@400;600;700&display=swap');
+
+body.editorial-page {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3eee4;
+    color: #111;
+    font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+}
+
+body.editorial-page .page-orb,
+body.editorial-page .stats-strip,
+body.editorial-page .signal-dot {
+    display: none;
+}
+
+body.editorial-page .site-header {
+    position: static;
+    background: #f3eee4;
+    border-bottom: 1px solid #111;
+    backdrop-filter: none;
+}
+
+body.editorial-page .site-header .container {
+    display: block;
+    padding: 0;
+}
+body.editorial-page .brand,
+body.editorial-page .paper-brand-lite {
+    display: block;
+    width: fit-content;
+    margin: 0.9rem auto;
+    color: #111;
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    letter-spacing: -0.04em;
+    text-transform: none;
+}
+
+body.editorial-page .nav,
+body.editorial-page .paper-nav-lite {
+    display: flex;
+    justify-content: center;
+    gap: 1.15rem;
+    flex-wrap: wrap;
+    padding: 0.9rem 0;
+    border-top: 1px solid #d7c9b6;
+    border-bottom: 1px solid #d7c9b6;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+body.editorial-page .nav a,
+body.editorial-page .paper-nav-lite a,
+body.editorial-page .text-link {
+    color: #111;
+}
+
+body.editorial-page h1,
+body.editorial-page h2,
+body.editorial-page h3 {
+    font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+    letter-spacing: -0.03em;
+}
+
+body.editorial-page .container {
+    width: min(1220px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+body.editorial-page .page,
+body.editorial-page .auth-shell {
+    padding: 2.25rem 0 3rem;
+}
+
+body.editorial-page .auth-panel,
+body.editorial-page .warning-shell,
+body.editorial-page .panel-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+body.editorial-page .auth-panel > *,
+body.editorial-page .warning-shell > *,
+body.editorial-page .panel-grid > *,
+body.editorial-page .form-preview-layout > * {
+    min-width: 0;
+    align-self: start;
+}
+
+body.editorial-page .auth-panel {
+    grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.85fr);
+}
+
+body.editorial-page .warning-shell {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.48fr);
+    align-items: start;
+}
+
+body.editorial-page .panel-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+    align-items: start;
+}
+
+body.editorial-page .auth-shell {
+    width: min(1220px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+body.editorial-page .dashboard-hero,
+body.editorial-page .panel-card,
+body.editorial-page .form-card,
+body.editorial-page .auth-intro,
+body.editorial-page .warning-card,
+body.editorial-page .side-card,
+body.editorial-page .alert {
+    background: #fbf8f2;
+    border: 1px solid #d7c9b6;
+    border-radius: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+    color: #111;
+}
+body.editorial-page input,
+body.editorial-page textarea {
+    background: #fffdf8;
+    border: 1px solid #cbbda9;
+    border-radius: 0;
+    color: #111;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    padding: 0.85rem 1rem;
+}
+
+body.editorial-page input[type="file"] {
+    padding: 0.75rem;
+    background: #f8f3ea;
+}
+
+body.editorial-page .form-card label {
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #5a4e40;
+}
+
+body.editorial-page .form-card h2 {
+    margin: 0 0 0.5rem;
+}
+
+body.editorial-page .form-card {
+    display: grid;
+    gap: 0.9rem;
+    align-content: start;
+}
+
+body.editorial-page button,
+body.editorial-page .link-button {
+    border-radius: 0;
+    border: 1px solid #111;
+    background: #111;
+    color: #f7f2e8;
+    box-shadow: none;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    padding: 0.85rem 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+body.editorial-page .secondary { background: transparent; color: #111; }
+body.editorial-page .danger { background: #8c1d18; border-color: #8c1d18; color: #fff5f3; }
+body.editorial-page .panel-full { grid-column: 1 / -1; }
+body.editorial-page .dashboard-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px solid #e1d7c9;
+    padding: 1rem 0;
+}
+body.editorial-page .dashboard-item:last-child { border-bottom: 0; }
+body.editorial-page .hero-text, body.editorial-page .panel-card p, body.editorial-page .auth-intro p, body.editorial-page .dashboard-item p, body.editorial-page .field-help, body.editorial-page .meta { color: #555; font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif; }
+body.editorial-page .eyebrow { color: #7a2418; }
+body.editorial-page .dashboard-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+body.editorial-page .dashboard-badge {
+    min-width: 180px;
+    display: grid;
+    gap: 0.45rem;
+    padding-left: 1.25rem;
+    border-left: 1px solid #d7c9b6;
+    align-content: start;
+}
+body.editorial-page .dashboard-badge-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 86px;
+    min-height: 86px;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d7c9b6;
+    background: #f7f0e3;
+    color: #7a2418;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1;
+    font-weight: 700;
+}
+body.editorial-page .dashboard-badge-text {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid #d7c9b6;
+    background: #fffaf2;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+    color: #6c6153;
+}
+body.editorial-page .editorial-note {
+    border-top: 1px solid #d7c9b6;
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+body.editorial-page .article-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 999px;
+    border: 1px solid #cbbda9;
+    margin: 1rem 0;
+}
+body.editorial-page .dashboard-hero,
+body.editorial-page .panel-card,
+body.editorial-page .form-card,
+body.editorial-page .auth-intro,
+body.editorial-page .warning-card,
+body.editorial-page .side-card,
+body.editorial-page .alert {
+    padding: 1.5rem;
+}
+body.editorial-page .button-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+body.editorial-page .alert {
+    display: grid;
+    gap: 0.45rem;
+}
+body.editorial-page .alert p,
+body.editorial-page .dashboard-item p,
+body.editorial-page .dashboard-item strong {
+    margin: 0;
+}
+body.editorial-page .dashboard-list {
+    display: grid;
+    gap: 0.2rem;
+}
+body.editorial-page .profile-panel h1,
+body.editorial-page .actions-panel h2,
+body.editorial-page .preview-panel h2 {
+    margin-bottom: 0.75rem;
+}
+body.editorial-page .profile-summary {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    align-items: center;
+    margin: 1.2rem 0 1rem;
+}
+body.editorial-page .profile-avatar-fallback {
+    width: 120px;
+    height: 120px;
+    border: 1px solid #cbbda9;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    background: #efe5d6;
+    color: #7a2418;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-weight: 700;
+}
+body.editorial-page .profile-meta {
+    display: grid;
+    gap: 0.4rem;
+}
+body.editorial-page .profile-meta p {
+    margin: 0;
+}
+body.editorial-page .profile-handle {
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.76rem;
+    color: #7a2418;
+}
+body.editorial-page .form-preview-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.9fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+body.editorial-page .form-wrapper {
+    display: grid;
+    gap: 1rem;
+    align-content: start;
+}
+body.editorial-page .auth-benefits {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1.4rem;
+}
+body.editorial-page .auth-benefits span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: fit-content;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid #d7c9b6;
+    background: #f7f0e3;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.82rem;
+    color: #4f463b;
+}
+body.editorial-page .auth-benefits i {
+    color: #7a2418;
+}
+body.editorial-page .preview-panel {
+    position: sticky;
+    top: 1.5rem;
+}
+
+body.editorial-page .warning-hero h1,
+body.editorial-page .auth-intro h1,
+body.editorial-page .dashboard-hero h1 {
+    margin-top: 0;
+}
+body.editorial-page .profile-preview-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid #d7c9b6;
+    background: #f7f0e3;
+}
+body.editorial-page .profile-preview-avatar-shell {
+    display: grid;
+    align-content: start;
+}
+body.editorial-page .profile-preview-avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 999px;
+    border: 1px solid #cbbda9;
+}
+body.editorial-page .profile-preview-body {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+}
+body.editorial-page .profile-preview-body h3 {
+    margin: 0;
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+}
+body.editorial-page .preview-card {
+    border: 1px solid #d7c9b6;
+    background: #f7f0e3;
+}
+body.editorial-page .preview-image-shell {
+    min-height: 210px;
+    background: linear-gradient(180deg, #efe5d6 0%, #e4d3bc 100%);
+    border-bottom: 1px solid #d7c9b6;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+body.editorial-page .preview-image {
+    width: 100%;
+    height: 100%;
+    min-height: 210px;
+    object-fit: cover;
+    display: block;
+}
+body.editorial-page .preview-placeholder {
+    display: grid;
+    gap: 0.55rem;
+    justify-items: center;
+    color: #7b6b58;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+}
+body.editorial-page .preview-placeholder i {
+    font-size: 1.5rem;
+    color: #7a2418;
+}
+body.editorial-page .preview-card-body {
+    padding: 1.25rem;
+    display: grid;
+    gap: 0.9rem;
+}
+body.editorial-page .preview-kicker {
+    margin: 0;
+    color: #7a2418;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    font-size: 0.76rem;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+}
+body.editorial-page .preview-card h3 {
+    margin: 0;
+    font-size: clamp(1.45rem, 2.4vw, 2rem);
+}
+body.editorial-page .preview-excerpt {
+    margin: 0;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    color: #4b443b;
+    line-height: 1.7;
+}
+body.editorial-page .preview-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+body.editorial-page .preview-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #cbbda9;
+    background: #fffaf2;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #5a4e40;
+}
+body.editorial-page .preview-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    color: #5a4e40;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.82rem;
+}
+body.editorial-page .preview-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+body.editorial-page .preview-link {
+    color: #111;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+    text-decoration: none;
+    border-bottom: 1px solid #111;
+    width: fit-content;
+    padding-bottom: 0.2rem;
+}
+body.editorial-page .site-footer {
+    margin-top: 2.5rem;
+    border-top: 1px solid #d7c9b6;
+    padding: 1.35rem 0 2rem;
+}
+body.editorial-page .site-footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+body.editorial-page .site-footer-brand {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+}
+body.editorial-page .site-footer-note {
+    margin: 0;
+    color: #5a4e40;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    line-height: 1.6;
+}
+body.editorial-page .site-footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+}
+body.editorial-page .site-footer-nav a {
+    color: #111;
+    text-decoration: none;
+}
+body.editorial-page .admin-stats-grid,
+body.editorial-page .admin-section-grid {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+body.editorial-page .admin-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+body.editorial-page .admin-section-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+body.editorial-page .admin-stat-card h2 {
+    margin: 0 0 0.45rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+body.editorial-page .admin-table {
+    display: grid;
+    gap: 0;
+    margin-top: 1rem;
+}
+body.editorial-page .admin-table-head,
+body.editorial-page .admin-table-row {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) minmax(100px, 0.9fr) minmax(80px, 0.7fr) minmax(0, 1.45fr);
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e1d7c9;
+}
+body.editorial-page .admin-table-head {
+    padding-top: 0;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6c6153;
+}
+body.editorial-page .admin-table-row > span,
+body.editorial-page .admin-table-row strong,
+body.editorial-page .admin-table-row small {
+    min-width: 0;
+}
+body.editorial-page .admin-table-row small {
+    display: inline-block;
+    margin-top: 0.2rem;
+    color: #7a2418;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: 0.05em;
+}
+body.editorial-page .admin-inline-form {
+    display: inline-flex;
+}
+body.editorial-page .admin-badge {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid #d7c9b6;
+    background: #fffaf2;
+    font-family: "Libre Franklin", "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+    color: #6c6153;
+}
+@media (max-width: 780px) {
+    body.editorial-page .auth-panel,
+    body.editorial-page .panel-grid,
+    body.editorial-page .warning-shell,
+    body.editorial-page .form-preview-layout,
+    body.editorial-page .admin-stats-grid,
+    body.editorial-page .admin-section-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body.editorial-page .admin-table-head {
+        display: none;
+    }
+
+    body.editorial-page .admin-table-row {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+    }
+
+    body.editorial-page .preview-panel {
+        position: static;
+    }
+
+    body.editorial-page .profile-summary {
+        grid-template-columns: 1fr;
+        justify-items: start;
+    }
+
+    body.editorial-page .profile-preview-card {
+        grid-template-columns: 1fr;
+    }
+
+    body.editorial-page .dashboard-hero {
+        flex-direction: column;
+    }
+
+    body.editorial-page .dashboard-badge {
+        min-width: 0;
+        width: 100%;
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid #d7c9b6;
+        padding-top: 1rem;
+    }
+
+    body.editorial-page .site-footer-inner {
+        flex-direction: column;
+    }
+}
+
+body.editorial-page {
+    background: #f5f7fa;
+    color: #1d1d1f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .site-header {
+    background: #ffffff;
+    border-top: 4px solid #f37021;
+    border-bottom: 1px solid #d9e1ea;
+}
+
+body.editorial-page .brand,
+body.editorial-page .paper-brand-lite {
+    color: #f37021;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+body.editorial-page .nav,
+body.editorial-page .paper-nav-lite {
+    border-top: 1px solid #eef2f6;
+    border-bottom: 1px solid #eef2f6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .nav a,
+body.editorial-page .paper-nav-lite a,
+body.editorial-page .text-link,
+body.editorial-page .site-footer-nav a {
+    color: #0b4ea2;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+body.editorial-page h1,
+body.editorial-page h2,
+body.editorial-page h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .dashboard-hero,
+body.editorial-page .panel-card,
+body.editorial-page .form-card,
+body.editorial-page .auth-intro,
+body.editorial-page .warning-card,
+body.editorial-page .side-card,
+body.editorial-page .alert {
+    background: #ffffff;
+    border: 1px solid #dfe6ee;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(12, 35, 64, 0.06);
+    color: #1d1d1f;
+}
+
+body.editorial-page input,
+body.editorial-page textarea {
+    background: #ffffff;
+    border: 1px solid #cfd8e3;
+    border-radius: 8px;
+    color: #1d1d1f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page input[type="file"] {
+    background: #f7f9fc;
+}
+
+body.editorial-page .form-card label,
+body.editorial-page .hero-text,
+body.editorial-page .panel-card p,
+body.editorial-page .auth-intro p,
+body.editorial-page .dashboard-item p,
+body.editorial-page .field-help,
+body.editorial-page .meta,
+body.editorial-page .site-footer-note,
+body.editorial-page .auth-benefits span,
+body.editorial-page .preview-meta,
+body.editorial-page .preview-excerpt {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #5b6470;
+}
+
+body.editorial-page .eyebrow,
+body.editorial-page .auth-benefits i,
+body.editorial-page .preview-kicker {
+    color: #f37021;
+}
+
+body.editorial-page button,
+body.editorial-page .link-button {
+    border-radius: 8px;
+    border: 1px solid #f37021;
+    background: #f37021;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .secondary {
+    background: #ffffff;
+    color: #0b4ea2;
+    border-color: #cfd8e3;
+}
+
+body.editorial-page .dashboard-item {
+    border-bottom: 1px solid #e8edf3;
+}
+
+body.editorial-page .dashboard-badge {
+    border-left: 1px solid #dfe6ee;
+}
+
+body.editorial-page .dashboard-badge-number {
+    border: 1px solid #ffd5bf;
+    background: #fff1e8;
+    color: #f37021;
+}
+
+body.editorial-page .dashboard-badge-text {
+    border: 1px solid #dfe6ee;
+    background: #f7f9fc;
+    color: #5b6470;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .editorial-note,
+body.editorial-page .site-footer {
+    border-top: 1px solid #dfe6ee;
+}
+
+body.editorial-page .profile-avatar-fallback {
+    border: 2px solid #e4ebf2;
+    background: #fff1e8;
+    color: #f37021;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.editorial-page .site-footer {
+    background: #ffffff;
+}
+
